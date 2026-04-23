@@ -1,0 +1,7 @@
+node_modules
+
+# Archives / caches
+*.zip
+node_modules/
+.npm-cache/
+.env
