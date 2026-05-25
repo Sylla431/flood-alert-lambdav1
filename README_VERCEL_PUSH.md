@@ -44,7 +44,7 @@ npx vercel
 ## Test with curl
 
 ```bash
-curl -X POST "https://<your-vercel-domain>/api/send-notification" \
+curl -X POST "https://flood-alert-lambdav1.vercel.app/api/send-notification" \
   -H "Content-Type: application/json" \
   -d '{
     "token":"<FCM_TOKEN>",
